@@ -1,3 +1,3 @@
 Welcome to the ast wiki!
 
-![at t](https://github.com/jaypatnk/ast/assets/119886133/9d42b4cd-54ab-43ee-b2ac-38890348d5a7)
+![image](https://github.com/jaypatnk/ast/assets/119886133/cf184d6e-762e-4bae-9d2d-5ded631d004e)
